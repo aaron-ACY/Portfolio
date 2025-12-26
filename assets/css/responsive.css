@@ -1,0 +1,198 @@
+
+/* ====================================
+   RESPONSIVE - TABLET & MOBILE
+   ==================================== */
+
+.header__toggle,
+.header__close {
+  display: none;
+}
+
+/* --- MOBILE & TABLET (screen < 768px) --- */
+@media screen and (max-width: 768px) {
+  .header__toggle {
+    display: block;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+  }
+
+  .header__nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 250px;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.2);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    padding: 4rem 2rem;
+    transition: right 0.4s ease;
+    z-index: 1000;
+  }
+
+  .header__nav.show-menu {
+    right: 0;
+  }
+
+  .header__close {
+    display: block;
+    position: absolute;
+    top: 0.5rem;
+    right: 1.5rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #333;
+    z-index: 100;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .header__nav-link {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1d1d1d;
+    display: block;
+    padding: 12px 30px;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    text-align: center;
+  }
+
+  .header__nav-link:hover {
+    color: #ff7f50;
+  }
+
+  .hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+      url("https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?q=80&w=2076&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+  }
+
+  .hero__image {
+    display: none;
+  }
+
+  .hero__content {
+    margin-top: 0;
+    min-width: 100%;
+    z-index: 2;
+  }
+
+  .hero__title {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-top: 180px;
+    margin-bottom: 10px;
+  }
+
+  .hero__subtitle {
+    font-size: 1.1rem;
+    color: #dddddd;
+    margin-bottom: 20px;
+  }
+
+  .hero__location {
+    color: #cccccc;
+  }
+
+  .hero__social-links {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .hero__social-link {
+    color: #ffffff;
+    font-size: 1.5rem;
+  }
+
+  /* --- CARD SECTION (IT BERRIES) --- */
+.card {
+        position: relative; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 20px;
+        overflow: hidden; 
+        text-align: center;
+    }
+
+    .card__content {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card__title {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: #fff;
+    }
+
+    .card__description {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        color: #ddd;
+    }
+
+    .card__image {
+        position: absolute; 
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%); 
+        z-index: 1; 
+        
+        width: 80%; 
+        max-width: 400px;
+        display: flex;
+        justify-content: center;
+        
+        opacity: 0.15; 
+        pointer-events: none; 
+    }
+
+    .card__image img {
+        width: 100%;
+        height: auto;
+        filter: brightness(0) invert(1); 
+    }
+
+    .portfolio__gallery {
+        gap: 20px; 
+    }
+
+    .portfolio__item {
+        flex-basis: 100%;
+        max-width: 100%;
+        height: auto; 
+        aspect-ratio: 4/3;
+    }
+    
+    .portfolio__filters {
+        flex-wrap: wrap; 
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .portfolio__filter {
+        font-size: 0.8rem; 
+        padding: 5px 10px;
+    }
+}
